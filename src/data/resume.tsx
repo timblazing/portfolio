@@ -33,10 +33,5 @@ export const DATA = {
       description: "Sports calendars from ESPN data",
       href: "https://sportscal.site",
     },
-    {
-      title: "Components",
-      description: "My personal design system",
-      href: "https://components.blasingame.dev",
-    },
   ],
 } as const;
